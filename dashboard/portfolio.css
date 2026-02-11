@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+
+    margin: 0;
+    color: white;
+}
+body{
+    background-color:#001;
+}
+.profile{        
+}
+/* the dot means the class*/
+.menu{
+    background-color: #123;
+    width:260px;
+    height:100vh;
+    padding:20px;
+
+}
+ul{
+    list-style:none;
+    position:relative;
+    height:95%;
+
+}
+ ul li a{
+    display:black;
+    text-decoration: none;
+    padding:10px;
+    margin: 10px 0;
+    border-radius:8px;
+    display:flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.5s;
+}
+ul li a:hover, .active{
+    background-color:#ffffff55;
+
+
+
+ }
+.log-out{
+    position: absolute;
+    
+}
